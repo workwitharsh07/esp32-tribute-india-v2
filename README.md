@@ -1,4 +1,4 @@
-# 🇮🇳 ESP32 Independence Tribute V2
+# ESP32 Independence Tribute V2
 
 An animated **Independence Day tribute to India** built with an **ESP32** and a **128×64 SSD1306 OLED display**. Version 2 features multiple patriotic scenes including rockets, satellites, atomic energy, moon missions, fireworks, the Ashoka Chakra, and emotional tribute messages.
 
